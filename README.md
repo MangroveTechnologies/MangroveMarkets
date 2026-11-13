@@ -10,8 +10,8 @@ escrow are under construction.
 
 | Product | Python | TypeScript | Use it for |
 | --- | --- | --- | --- |
-| **MangroveMarkets** (this repo) | [`mangrovemarkets` 1.1.1](https://pypi.org/project/mangrovemarkets/1.1.1/), import `mangrove_markets` | [`@mangrove-ai/markets` 0.4.0](https://www.npmjs.com/package/@mangrove-ai/markets/v/0.4.0) (verify the registry release) | Markets DEX, wallet and venue account workflows. |
-| **MangroveAI** ([separate SDK repo](https://github.com/MangroveTechnologies/MangroveAI-SDK)) | [`mangroveai` 2.2.0](https://pypi.org/project/mangroveai/2.2.0/), import `mangrove_ai` | [`@mangrove-ai/sdk` 1.1.0](https://www.npmjs.com/package/@mangrove-ai/sdk/v/1.1.0) (verify the registry release) | AI strategy, backtesting and execution APIs. |
+| **MangroveMarkets** (this repo) | [`mangrovemarkets` 1.1.1](https://pypi.org/project/mangrovemarkets/1.1.1/), import `mangrove_markets` | [`@mangrove-ai/markets` 0.4.0](https://www.npmjs.com/package/@mangrove-ai/markets/v/0.4.0), import `@mangrove-ai/markets` | Markets DEX, wallet and venue account workflows. |
+| **MangroveAI** ([separate SDK repo](https://github.com/MangroveTechnologies/MangroveAI-SDK)) | [`mangroveai` 2.4.1](https://pypi.org/project/mangroveai/2.4.1/), import `mangrove_ai` | [`@mangrove-ai/sdk` 1.1.0](https://www.npmjs.com/package/@mangrove-ai/sdk/v/1.1.0), import `@mangrove-ai/sdk` | AI strategy, backtesting and execution APIs. |
 
 **Breaking product boundary:** published `@mangrove-ai/sdk` versions 0.1.2,
 0.2.0 and 0.3.0 are the legacy **Markets** client. Version 1.x of that name is
@@ -20,10 +20,12 @@ callers use `@mangrove-ai/markets` 0.4.0; `@mangrove-ai/client` was an
 unpublished AI candidate and is not a published alias.
 See the [npm product migration and release order](docs/npm-product-migration.md).
 
-Registry checkpoint: November 2, 2026: Markets Python 1.1.1 and npm 0.4.0,
-plus AI Python 2.2.0 and npm 1.1.0, are published. This branch prepares Markets
+Registry checkpoint: November 13, 2026: Markets Python 1.1.1 and npm 0.4.0,
+plus AI Python 2.4.1 and npm 1.1.0, are published. This branch prepares Markets
 Python 1.1.2 and npm 0.4.1 with the complete MIT notice in both distributions;
-those patch versions are release candidates until registry verification.
+those patch versions are release candidates until registry verification. Merging
+this branch automatically starts the existing npm 0.4.1 publisher; Python 1.1.2
+uses the existing manual release workflow after merge.
 The [capability matrix](docs/markets-sdk-capability-matrix.md) separates
 publication from live acceptance.
 
