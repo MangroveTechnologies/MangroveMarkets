@@ -15,10 +15,11 @@ Terraform root in `MangroveMarkets-MCP-Server/infra/terraform/hosting-ci.tf`
 declares an additive member for the exact
 `repo:MangroveTechnologies/MangroveMarkets:ref:refs/heads/main` subject on the
 existing deployment account. The previous owner-name grant does not match this
-repository. See [issue65](https://github.com/MangroveTechnologies/MangroveMarkets/issues/65)
-and the separate [existing infrastructure reconciliation PR95](https://github.com/MangroveTechnologies/MangroveMarkets-MCP-Server/pull/95).
-The infrastructure owner must review the full actual-backend plan before any
-member apply; this workflow change performs no IAM or provider-trust update.
+repository. The source merge order is [MCP PR105](https://github.com/MangroveTechnologies/MangroveMarkets-MCP-Server/pull/105)
+first for its infra/workflow push guard, then [MCP PR95](https://github.com/MangroveTechnologies/MangroveMarkets-MCP-Server/pull/95)
+for the Terraform reconciliation containing the additive member. See [issue65](https://github.com/MangroveTechnologies/MangroveMarkets/issues/65).
+The infrastructure owner must review a fresh full actual-backend plan before
+any member apply. This workflow change performs no IAM or provider-trust update.
 
 After that reviewed setup and human source merges, run:
 
